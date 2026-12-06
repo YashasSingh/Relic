@@ -1,14 +1,17 @@
 
 
 
-
+Total time 51.8167 hours
+ 51 hours 49 minutes across 15 entries.
+Ai Gen^
 ---
 
 ## 10-26-20
 *(Logged: 10/27/2026)*
+_Time spent: 1.1166666666666667h_
+I'm finally done with this project I finished wiring the missing thing, this was the 5v lines sd power cards and anthing else that i missed orginally. Just did this the other day and this is it so all I have to do is  submit 
 
-I'm finally done with this project I finished wiring the missing thing, this was the 5v lines sd power cards and anthing else that i missed orginally. Just did this the other day and this is it so all I have to do is  submit ![screenshot]
-
+![alt text](imgs/last.png)
 [lapse](https://lapse.hackclub.com/timelapse/18y-H-Yuuu93)
 
 
