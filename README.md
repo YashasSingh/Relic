@@ -2,6 +2,7 @@
 
 Relic is a custom USB-C hardware prototype and PCB design exploration focused on building a small hub / power-delivery interface with USB data routing, charging logic, and power switching. This is meant for the steamdeck, but it can also be used laptops or phones.
 
+
 ## Project summary
 
 This design appears to be an experimental USB-C board intended to support:
@@ -24,6 +25,6 @@ The project is clearly in an iterative prototype stage rather than a finished co
 ![alt text](imgs/pg2.png)
 ![alt text](imgs/pg3.png)
 ![alt text](imgs/purchase.png)
-
-![alt text](imgs/imagenew.png)
+![alt text](imgs/purchasenewer.png)
+![alt text](imgs/imagenewer.png)
 No explicit license was provided in the workspace. If you intend to share or manufacture this design, confirm the legal and licensing requirements before distributing or commercializing the PCB files.
