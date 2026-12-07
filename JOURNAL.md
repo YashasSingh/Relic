@@ -1,9 +1,8 @@
 
 
 
-Total time 51.8167 hours
- 51 hours 49 minutes across 15 entries.
-Ai Gen^
+Total time 55.4 hours
+![alt text](imgs/time.png)
 ---
 
 ## 10-26-20
