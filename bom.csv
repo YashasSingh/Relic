@@ -1,9 +1,44 @@
-item,cost
-PCB board,4.00
-Shipping^,6.59
-Components,26.79
-Shipping^,12.82
-Tax (5%),3.52
-Total,52.97
-"Flux+soddering componets (self-sourced) ",0.00
-
+item,cost,link
+PCB board,4.00,
+Shipping^,6.59,
+Components,26.79,
+  C1634 | CL10C100JB8NNNC | Samsung Electro-Mechanics | 0603 | Qty 100 | 10pF ±5% 50V Ceramic Capacitor C0G 0603,0.61,https://www.lcsc.com/product-detail/C1634.html
+  C2930076 | FRC0603F2102TS | FOJAN | 0603 | Qty 100 | 21kΩ ±1% 100mW 0603 Thick Film Resistor,0.20,https://www.lcsc.com/product-detail/C2930076.html
+  C871726 | RT1206CRE07900KL | YAGEO | 1206 | Qty 10 | 900kΩ 250mW 200V Thin Film Resistor ±50ppm/℃ ±0.25% 1206 Chip Resistor - Surface Mount RoHS,0.63,https://www.lcsc.com/product-detail/C871726.html
+  C2907219 | FRC0805F1002TS | FOJAN | 0805 | Qty 100 | 10kΩ ±1% 125mW 0805 Thick Film Resistor,0.27,https://www.lcsc.com/product-detail/C2907219.html
+  C19725282 | GL3523-OTY3C | GENESYS | QFN-76(9x9) | Qty 1 | 4 Transceiver 5Gbps USB 3.1 QFN-76(9x9) Interface Controllers ,2.08,https://www.lcsc.com/product-detail/C19725282.html
+  C481918 | CRCW0402100KFKED | VISHAY | 0402 | Qty 100 | 100kΩ 63mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount RoHS,0.37,https://www.lcsc.com/product-detail/C481918.html
+"  C7427089 | ANR3015T4R7M | APV | SMD,3x3mm | Qty 20 | 1.3A 4.7uH ±20% 1.4A Magnetic Shielded Inductor SMD,3x3mm Fixed Inductors RoHS",0.51,https://www.lcsc.com/product-detail/C7427089.html
+  C2907044 | FRC0603F5101TS | FOJAN | 0603 | Qty 100 | 5.1kΩ ±1% 100mW 0603 Thick Film Resistor,0.19,https://www.lcsc.com/product-detail/C2907044.html
+  C602037 | CL21A226MAYNNNE | Samsung Electro-Mechanics | 0805 | Qty 10 | 22uF ±20% 25V Ceramic Capacitor X5R 0805,1.58,https://www.lcsc.com/product-detail/C602037.html
+"  C2689987 | U-A-39SS-W-1 | Korean Hroparts Elec | SMD | Qty 5 | USB-A (USB TYPE-A) Receptacle Connector 9 Position Surface Mount, Right Angle",1.16,https://www.lcsc.com/product-detail/C2689987.html
+  C114549 | RC0805FR-07680RL | YAGEO | 0805 | Qty 100 | 125mW 680Ω 150V Thick Film Resistor ±100ppm/℃ ±1% 0805 Chip Resistor - Surface Mount RoHS,0.61,https://www.lcsc.com/product-detail/C114549.html
+  C93942 | RC0402FR-0720KL | YAGEO | 0402 | Qty 100 | 20kΩ 62.5mW 50V Thick Film Resistor ±100ppm/℃ ±1% 0402 Chip Resistor - Surface Mount RoHS,0.13,https://www.lcsc.com/product-detail/C93942.html
+  C138063 | RC0402FR-0711KL | YAGEO | 0402 | Qty 100 | 62.5mW 11kΩ 50V Thick Film Resistor ±100ppm/℃ ±1% 0402 Chip Resistor - Surface Mount RoHS,0.32,https://www.lcsc.com/product-detail/C138063.html
+  C844796 | CRCW060351K0FKEA | VISHAY | 0603 | Qty 100 | 100mW 51kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount RoHS,0.52,https://www.lcsc.com/product-detail/C844796.html
+  C54968 | 0402WGF5622TCE | UNI-ROYAL | 0402 | Qty 100 | 56.2kΩ ±1% 62.5mW 0402 Thick Film Resistor,0.08,https://www.lcsc.com/product-detail/C54968.html
+  C5250745 | AP62300Z6-7 | DIODES | SOT-563 | Qty 5 | 750kHz Step-down type Adjustable 800mV~7V 3A SOT-563 Voltage Regulators - DC DC Switching Regulators RoHS,1.26,https://www.lcsc.com/product-detail/C5250745.html
+  C24833806 | HUSB238A-BB001-QN16R | Hynetek | QFN-16L-EP(3x3) | Qty 1 | Power Receiver Controller 1C QFN-16L-EP(3x3) Power Management - Specialized ,0.65,https://www.lcsc.com/product-detail/C24833806.html
+  C15850 | CL21A106KAYNNNE | Samsung Electro-Mechanics | 0805 | Qty 20 | 10uF ±10% 25V Ceramic Capacitor X5R 0805,0.88,https://www.lcsc.com/product-detail/C15850.html
+  C165948 | TYPE-C-31-M-12 | Korean Hroparts Elec | SMD | Qty 5 | USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount,0.87,https://www.lcsc.com/product-detail/C165948.html
+  C393941 | TF PUSH | SHOU HAN | SMD | Qty 10 | Micro SD card (TF card) Connector and Ejector Push-Push Surface Mount,0.64,https://www.lcsc.com/product-detail/C393941.html
+  C157358 | GL3224-ONY04 | GENESYS | QFN-48-EP(7x7) | Qty 1 | 2 USB to SD/MMC 5Gbps QFN-48-EP(7x7) Interface Controllers RoHS,1.41,https://www.lcsc.com/product-detail/C157358.html
+  C266603 | SD-106M | XUNPU | SMD | Qty 1 | Standard SD card Connector and Ejector Push-Push Surface Mount,0.52,https://www.lcsc.com/product-detail/C266603.html
+  C2879827 | U261-121N-4BS2S | XKB Connection | SMD | Qty 1 | USB-C (USB TYPE-C) Receptacle Connector 12 Position Surface Mount,1.29,https://www.lcsc.com/product-detail/C2879827.html
+  C5444544 | XL2EL89COI-111YLC-25M | YXC Crystal Oscillators | SMD3225-4P | Qty 5 | Crystal 25MHz ±10ppm 12pF SMD3225-4P,0.39,https://www.lcsc.com/product-detail/C5444544.html
+  C29936 | CL10B105KA8NNNC | Samsung Electro-Mechanics | 0603 | Qty 10 | 1uF ±10% 25V Ceramic Capacitor X7R 0603,0.18,https://www.lcsc.com/product-detail/C29936.html
+  C5445980 | SL34A | FUXINSEMI | DO-214AC(SMA) | Qty 10 | Diode 40V 3A Surface Mount DO-214AC(SMA),0.53,https://www.lcsc.com/product-detail/C5445980.html
+  C5337197 | SI2319 | HXY MOSFET | SOT-23 | Qty 10 | P-Channel 40V 5A 1.4W Surface Mount SOT-23,0.60,https://www.lcsc.com/product-detail/C5337197.html
+  C269704 | RMC06031K1%N | TyoHM | 0603 | Qty 100 | 1kΩ ±1% 100mW 0603 Thick Film Resistor,0.43,https://www.lcsc.com/product-detail/C269704.html
+  C99782 | RC0603FR-074K7L | YAGEO | 0603 | Qty 100 | 100mW 4.7kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS,0.32,https://www.lcsc.com/product-detail/C99782.html
+"  C5349703 | APH0630T3R3M | APV | SMD,7x6.6mm | Qty 10 | 8.5A 3.3uH ±20% 27mΩ 9.5A Molded inductor SMD,7x6.6mm Fixed Inductors RoHS",0.52,https://www.lcsc.com/product-detail/C5349703.html
+  C2984265 | 15-21SURC/S530-A3/3T | EVERLIGHT | 1206 | Qty 5 | Red LED Indication - Discrete 1206,0.11,https://www.lcsc.com/product-detail/C2984265.html
+  C37323734 | FS32X125K101EGG | PSA | 1210 | Qty 5 | 1.2uF ±10% 100V Ceramic Capacitor X7R 1210,0.79,https://www.lcsc.com/product-detail/C37323734.html
+  C23184 | 0603WAF4992T5E | UNI-ROYAL | 0603 | Qty 100 | 49.9kΩ ±1% 100mW 0603 Thick Film Resistor,0.29,https://www.lcsc.com/product-detail/C23184.html
+  C371347 | CM108B | Cmedia | LQFP-48(7x7) | Qty 1 | Encoder/decoder 44.1kHz~48kHz LQFP-48(7x7) Audio Special Purpose RoHS,4.05,https://www.lcsc.com/product-detail/C371347.html
+  C49678 | CC0805KRX7R9BB104 | YAGEO | 0805 | Qty 40 | 100nF ±10% 50V Ceramic Capacitor X7R 0805,0.82,https://www.lcsc.com/product-detail/C49678.html
+  C107040 | CC0603JRNPO9BN180 | YAGEO | 0603 | Qty 100 | 18pF ±5% 50V Ceramic Capacitor NP0 0603,0.67,https://www.lcsc.com/product-detail/C107040.html
+Shipping^,12.82,
+Tax (5%),3.52,
+Total,52.97,
+Flux+soddering componets (self-sourced) ,0.00,

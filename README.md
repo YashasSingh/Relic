@@ -15,6 +15,24 @@ This was worked on Easyeda pro so it should work if you download all files in th
 ## Further work
 This is not a commerical ready project yet. I didnt set up any of the flash chip to upload specific names as and sd card, moreover I have yet to test the max voltages and funky handling to see if any sort of mishandling breaks the device, which will happen more likley than not during heavy gameing sessions on my bed or whatever
 
+## Assembly
+There are two routes to purchase and make this yourself, manual vs automatic
+
+### Manual
+Take all files from the production folder and upload it to jlcpcb (my way) or whatever production service choice you choose to have them assemble it, it will be easier but a lot more expensive in total, maybe plus 40-70 dollars for final price. You could also instead of assembly you can buy the components and sodder them yourself.
+
+or 
+
+### Automatic 
+Download the pcb file ie, total file project or the eprj2 file(prefered), and upload it to easy eda pro editor, once there you can edit the board to your need or go directly to ordering the board. Very self explanatory but it takes you directly to the ordering page on jlcpcb from there you can choose the assembly or choose to buy the parts from lscs where you sodder yourself. 
+
+
+#### Soddering yourself
+I would only use a hot plate, that is mandatory but I havent gotten to that part. Hot plate on the chip side and manual sodder or hot gun on the capacitor side should be okay. 
+
+### Testing
+Havent gotten here so I cant check any fails or issues, will update once i do.
+
 ## Pictures 3d View
 ![alt text](imgs/3dview.png)
 ![alt text](imgs/back.png)  
